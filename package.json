@@ -12,7 +12,7 @@
   "keywords": [],
   "license": "ISC",
   "main": "index.js",
-  "name": "apollo-server",
+  "name": "template-apollo-server-typescript",
   "scripts": {
     "compile": "tsc",
     "start": "pnpm run compile && node ./dist/index.js"
