@@ -1,4 +1,4 @@
-# template-apollo-server-typescript
+# apollo-server-typescript
 
 > A standalone TypeScript GraphQL microservice built on Apollo Server 4, featuring top-level await bootstrapping, schema introspection, and Apollo Sandbox tooling.
 
@@ -8,13 +8,13 @@
 
 ## 📌 Architecture & Overview
 
-`apollo-server` provides a clean, minimal reference architecture for deploying standalone GraphQL microservices with Apollo Server 4 and TypeScript. Built for Node.js 20+ runtimes utilizing native ECMAScript Modules (ESM) and top-level `await`, it demonstrates how to bootstrap Apollo Server without external Express boilerplate using `startStandaloneServer`.
+`apollo-server-typescript` provides a clean, minimal reference architecture for deploying standalone GraphQL microservices with Apollo Server 4 and TypeScript. Built for Node.js 20+ runtimes utilizing native ECMAScript Modules (ESM) and top-level `await`, it demonstrates how to bootstrap Apollo Server without external Express boilerplate using `startStandaloneServer`.
 
 The service illustrates fundamental GraphQL schema definition language (SDL), resolver function contracts, schema introspection, and zero-configuration Apollo Sandbox integration.
 
 ```
                               +-----------------------------------------------+
-                              |                 apollo-server                 |
+                              |           apollo-server-typescript            |
                               |                 (Port: 4000)                  |
                               |                                               |
 [ GraphQL Client / Sandbox ]  |  +--------------------+                       |
